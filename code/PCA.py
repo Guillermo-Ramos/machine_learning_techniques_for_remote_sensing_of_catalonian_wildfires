@@ -392,7 +392,7 @@ if fire_name in ["pont-vilomara-2022", "ribera-2019", "artesa-2022"]:
     print(classification_report(y_labels, y_pred_svm, target_names=["No Quemado", "Quemado"]))
     print("Confusion Matrix SVM:\n", confusion_matrix(y_labels, y_pred_svm))
 
-    # Apply morphology and compute ara
+    # Apply morphology and compute area
     
     rf_clean_map = apply_morphology(map_rf, radius_open = 3, radius_close = 1)
     svm_clean_map = apply_morphology(map_svm, radius_open = 3, radius_close = 1)
