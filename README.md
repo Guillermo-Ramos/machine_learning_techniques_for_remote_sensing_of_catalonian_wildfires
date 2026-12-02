@@ -4,7 +4,7 @@ pip install -r requirements.txt
 
 cd until PIVA or the name selected for the folder
 
-can also be accessed via https://github.com/Guillermo-Ramos/PIVA
+can also be accessed via https://github.com/Guillermo-Ramos/PIVA](https://github.com/Guillermo-Ramos/machine_learning_techniques_for_remote_sensing_of_catalonian_wildfires
 
 The first script is KMeans_Morphology.py, which runs the Kmeans + morphology algorithm
 The second script is PCA.py, which runs a PCA, then Kmeans, Random Forest, Support Virtual Machine and finally morphology.
